@@ -1,70 +1,96 @@
-# 🌤️ Weather App
+# Weather App
 
-Vue.js 3 va **Open-Meteo** (bepul, API kalitisiz) ob-havo API'si orqali qurilgan zamonaviy ob-havo ilovasi.
+A modern weather application built with Vue.js 3 and Open-Meteo API.  
+The application provides real-time weather information, forecasts, and location-based weather data without requiring an API key.
 
-## Xususiyatlari
+## Features
 
-- 🔍 Dunyo bo'ylab istalgan shaharni qidirish (geocoding)
-- 📍 Joriy joylashuv bo'yicha ob-havo (geolocation)
-- 🌡️ Joriy harorat, his qilinadigan harorat, namlik, shamol tezligi
-- ⏰ 24 soatlik prognoz
-- 📅 7 kunlik prognoz
-- 🎨 Ob-havo holatiga qarab o'zgaruvchi fon dizayni
-- 📱 Mobil qurilmalarga moslashgan (responsive)
+- Search for any city worldwide using geocoding
+- Get weather information based on current location
+- Current temperature and feels-like temperature
+- Humidity and wind speed information
+- 24-hour weather forecast
+- 7-day weather forecast
+- Dynamic background based on weather conditions
+- Fully responsive design for mobile and desktop devices
 
-## Texnologiyalar
+## Technologies
 
-- [Vue 3](https://vuejs.org/) (Composition API + `<script setup>`)
-- [Vite](https://vitejs.dev/)
-- [Open-Meteo API](https://open-meteo.com/) — ob-havo va geocoding uchun (API kaliti talab qilinmaydi)
+- Vue 3 (Composition API + `<script setup>`)
+- Vite
+- Open-Meteo API
+- Modern responsive UI development
 
-## O'rnatish
+## Installation
+
+Clone the repository:
 
 ```bash
-# Repozitoriyani klonlash
 git clone <repo-url>
-cd weather-app
+```
 
-# Paketlarni o'rnatish
+Install dependencies:
+
+```bash
 npm install
+```
 
-# Development serverni ishga tushirish
+Start the development server:
+
+```bash
 npm run dev
 ```
 
-Ilova `http://localhost:5173` manzilida ochiladi.
+The application will be available at:
 
-## Production uchun build
+```
+http://localhost:5173
+```
+
+## Production Build
+
+Create a production build:
 
 ```bash
 npm run build
+```
+
+Preview the production version:
+
+```bash
 npm run preview
 ```
 
-## Loyiha tuzilishi
+## Project Structure
 
 ```
 src/
 ├── components/
-│   ├── CitySearch.vue       # Shahar qidirish (geocoding)
-│   ├── CurrentWeather.vue   # Joriy ob-havo kartasi
-│   ├── HourlyForecast.vue   # 24 soatlik prognoz
-│   └── DailyForecast.vue    # 7 kunlik prognoz
+│   ├── CitySearch.vue       # City search and geocoding
+│   ├── CurrentWeather.vue   # Current weather display
+│   ├── HourlyForecast.vue   # 24-hour forecast
+│   └── DailyForecast.vue    # 7-day forecast
 ├── composables/
-│   └── useWeather.js        # API bilan ishlash logikasi
-├── App.vue                  # Asosiy komponent
-└── main.js                  # Ilova kirish nuqtasi
+│   └── useWeather.js        # Weather API logic
+├── App.vue                  # Main application component
+└── main.js                  # Application entry point
 ```
 
-## API haqida
+## API Integration
 
-Bu loyiha [Open-Meteo](https://open-meteo.com/) dan foydalanadi:
-- **Forecast API** — joriy, soatlik va kunlik ob-havo ma'lumotlari
-- **Geocoding API** — shahar nomi bo'yicha koordinatalarni topish
-- **Reverse Geocoding API** — koordinatalar bo'yicha joy nomini topish
+This project uses Open-Meteo API:
 
-API mutlaqo bepul va kalit talab qilmaydi.
+- Forecast API  
+  Provides current weather, hourly forecasts, and daily forecasts.
 
-## Litsenziya
+- Geocoding API  
+  Finds city coordinates based on location names.
 
-MIT
+- Reverse Geocoding API  
+  Converts coordinates into location information.
+
+Open-Meteo is completely free and does not require an API key.
+
+## License
+
+MIT License
